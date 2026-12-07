@@ -767,7 +767,7 @@ $("year").textContent=new Date().getFullYear();
 
 /* FIREBASE INITIALIZATION */
 try{
- app=initializeApp(firebaseConfig);
+ const app=initializeApp(firebaseConfig);
  auth=getAuth(app);
  db=getFirestore(app);
 }catch(error){
